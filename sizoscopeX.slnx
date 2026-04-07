@@ -10,4 +10,5 @@
   <Project Path="sizoscopeX.Browser/sizoscopeX.Browser.csproj" />
   <Project Path="sizoscopeX.Core/sizoscopeX.Core.csproj" />
   <Project Path="sizoscopeX.Desktop/sizoscopeX.Desktop.csproj" />
+  <Project Path="sizoscopeX.iOS/sizoscopeX.iOS.csproj" />
 </Solution>
